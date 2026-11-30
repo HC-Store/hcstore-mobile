@@ -24,8 +24,11 @@
     },
     "extra": {
       "eas": {
-        "projectId": "340b1f6e-3c62-40b3-8bcf-e201fd5afbdb"
+        "projectId": "0d3e7cd8-d6db-424a-99b4-1fe76363de44"
       }
-    }
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
