@@ -10,7 +10,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://URL-DO-SEU-BACKEND/api"
+        "EXPO_PUBLIC_API_URL": "https://hcstoreapi.onrender.com/api"
       }
     },
     "production": {
@@ -19,7 +19,7 @@
         "buildType": "app-bundle"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://URL-DO-SEU-BACKEND/api"
+        "EXPO_PUBLIC_API_URL": "https://hcstoreapi.onrender.com/api"
       }
     }
   },
